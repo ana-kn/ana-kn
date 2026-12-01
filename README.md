@@ -1,9 +1,7 @@
-<h3 align="left">Hi there, I'm Anastasiia <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40px">  </h3>
+<h3 align="left">Hi there, I'm Ana <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40px">  </h3>
 <h4 align="left">A passionate QA Engineer/Analyst from Ukraine, permanently residing in Denmark </h4>
 <br>
 
-Currently working as an Engineering Manager at <a href="https://www.corpayone.com/">CorpayOne</a>
-<br>
 
 #### 📫 How To Reach Me 
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:contato.weltonf@gmail.com)](mailto:ana.karnishyna@gmail.com)
